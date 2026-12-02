@@ -1,25 +1,23 @@
-### What is this?
-This `README.md` file is auto-created for all new projects.
+## Welcome to your Codio project
 
-### Why am I here?
-This file opens automatically when you open a project. 
+### What is this file?
+Codio creates this `README.md` for every new project and opens it automatically whenever the project opens.
 
-If you do not create Guides, this `README.md` will be what automatically opens for students. You can edit this file by clicking on the pencil icon in the upper right corner.
+If your project doesn't have a Guide, this is also the first file students will see. To edit it, click the pencil icon in the upper-right corner.
 
 ### How do I get started with Codio?
-Use this [Onboarding Guide](https://codio.com/home/starter-packs/2ae8501b-e5f7-4b07-8e9f-adb155fc6d10) for an interactive tutorial through the main features of Codio. Click on the link, click **Use Pack** and then click **Create** to add it to your projects.
+The [Onboarding Guide](https://codio.com/home/starter-packs/2ae8501b-e5f7-4b07-8e9f-adb155fc6d10) is an interactive tour of Codio's main features. Open the link, click **Use Pack**, then click **Create** to add it to your projects.
 
-### How do I close this file?
-At the top of your workspace you will see tabs for each open file. Click the x on the right hand side of the tab that says **README.md**.
-![readMeTab](https://global.codio.com/platform/readme.resources/readMeTab.png)
-
-### I expected to see or edit learning materials.
-Select **Tools->Guide->Play** to view the Guide for this project.
+### Where are the learning materials?
+If this project has a Guide, go to **Tools > Guide > Play** to open it.
 ![playGuide](https://global.codio.com/platform/readme.resources/playGuide.png)
 
-Click on the **Open Guides Editor** icon to edit the Guide.
-![guideEdit](https://global.codio.com/platform/readme.resources/guideEdit.png)
+To edit the Guide, click the pencil icon in the file tree on the left.
+
+### How do I close this file?
+Click the **x** on the **README.md** tab at the top of your workspace.
+![readMeTab](https://global.codio.com/platform/readme.resources/readMeTab.png)
 
 ### How do I delete this file?
-To delete this `README.md` file, right-click (ctrl-click on a Mac) on the file name in the file list.
+Right-click (Ctrl-click on a Mac) **README.md** in the file tree, then choose **Delete**.
 ![fileTree](https://global.codio.com/platform/readme.resources/fileTree.png)
